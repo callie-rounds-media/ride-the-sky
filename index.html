@@ -157,6 +157,7 @@ h2{font-size:clamp(42px,6.4vw,100px)}
  #close{align-items:flex-end}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.r{opacity:1;transform:none;filter:none}}
+@media (max-width:640px){#hero .bg{overflow:hidden}}
 
 #hook .inner{display:block}#hook .inner>*{max-width:430px}#hook .lead{margin-top:28px}
 #hook .shade{background:linear-gradient(90deg,rgba(5,5,7,.9) 0%,rgba(5,5,7,.74) 28%,rgba(5,5,7,0) 56%)}
@@ -176,7 +177,22 @@ h2{font-size:clamp(42px,6.4vw,100px)}
 #sky:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,8,20,.7) 28%,rgba(6,8,20,.12))}
 #hero,#hook,#concept,#beat,#close{background:var(--ink)}#lead,#gets,#time,#invest{background:none!important;z-index:1}.slide{z-index:1}
 #lead,#gets,#time,#invest{--mute:rgba(255,255,255,.86)}.card{background:rgba(8,10,24,.84)}.track:before{background:rgba(255,255,255,.4)}
-@media (max-width:640px){.cl{width:180vw;height:80vw}#sun{left:30%;width:70vw}#sky:after{background:rgba(6,8,20,.42)}}#hero .who{font-size:clamp(20px,2.2vw,32px);font-weight:300;letter-spacing:-.01em;margin-top:26px}
+@media (max-width:640px){.cl{width:180vw;height:80vw}#sun{left:30%;width:70vw}#sky:after{background:rgba(6,8,20,.42)}}
+#steps,.feat{min-height:0;padding-top:96px;padding-bottom:96px;z-index:1;background:none!important}
+#steps .lead,.feat .lead{max-width:640px;margin-top:22px}
+.steps{display:flex;flex-direction:column;gap:56px;margin-top:56px}
+.step{display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:center}
+.step:nth-child(even) figure{order:2}
+.step figure,.duo figure{margin:0;border-radius:22px;overflow:hidden;aspect-ratio:3/2;background:#111}
+.step img,.duo img{width:100%;height:100%;object-fit:cover;display:block}
+.step em{display:block;font-style:normal;font-size:14px;letter-spacing:.16em;color:var(--red);margin-bottom:14px}
+.step b{display:block;font-weight:300;font-size:clamp(28px,2.6vw,42px);letter-spacing:-.03em;line-height:1.08;margin-bottom:14px}
+.step p{font-size:17px;line-height:1.5;color:rgba(255,255,255,.86);max-width:440px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:44px}
+.feat .cards{grid-template-columns:repeat(4,1fr)}
+@media (max-width:900px){.feat .cards{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){#steps,.feat{padding-top:76px;padding-bottom:76px}.steps{gap:34px;margin-top:34px}.step{grid-template-columns:1fr;gap:16px}.step:nth-child(even) figure{order:0}.step figure,.duo figure{border-radius:16px}.step b{font-size:26px;margin-bottom:8px}.step p{font-size:15px}.duo{grid-template-columns:1fr;gap:10px;margin-top:28px}}
+#hero .who{font-size:clamp(20px,2.2vw,32px);font-weight:300;letter-spacing:-.01em;margin-top:26px}
 </style>
 </head>
 <body>
@@ -209,7 +225,7 @@ h2{font-size:clamp(42px,6.4vw,100px)}
   <div class="r d2"><p class="lead">At sunrise the balloon climbs above a sea of clouds. Noah stands on the very top with his BMX, Vavada on the envelope beneath his wheels, and the crew in the basket below filming every second.</p></div></div>
 </section>
 
-
+<section class="slide" id="steps"><div class="inner"><div class="eyebrow r">How it plays out</div><h2 class="r d1">From the field <span class="grad">to the edge.</span></h2><div class="steps"><div class="step r"><figure><img src="assets/inflate.jpg" alt="Concept render: Noah with his BMX in front of the Vavada balloon being inflated before sunrise" loading="lazy"></figure><div><em>01</em><b>Sunrise in Boituva</b><p>Before dawn in the fields of Boituva, the skydiving capital of Brazil, the crew fires up the black Vavada balloon while Noah gets his BMX ready.</p></div></div><div class="step r"><figure><img src="assets/top.jpg" alt="Concept render: Noah riding his BMX across the top of the balloon above the clouds" loading="lazy"></figure><div><em>02</em><b>On top of the balloon</b><p>Above the clouds, Noah climbs onto the top of the envelope, a huge black dome with nothing around it but sky, and rides across it toward the edge.</p></div></div><div class="step r"><figure><img src="assets/pov.jpg" alt="Concept render: helmet camera view over the handlebars, the balloon falling away to the clouds" loading="lazy"></figure><div><em>03</em><b>Over the edge</b><p>One push and he rolls off, filmed from his helmet as the sea of clouds opens up beneath his front wheel.</p></div></div><div class="step r"><figure><img src="assets/canopy.jpg" alt="Concept render: Noah under his parachute, his BMX floating down beside him on its own small parachute" loading="lazy"></figure><div><em>04</em><b>Under canopy</b><p>Noah lets go of the bike and opens his parachute. The BMX gets a small parachute of its own, so the two of them float down through the sunrise side by side.</p></div></div></div></div></section>
 
 
 
@@ -238,7 +254,7 @@ h2{font-size:clamp(42px,6.4vw,100px)}
 
 
 <section class="slide half" id="close">
-  <div class="bg zoom"><img src="assets/close.jpg" alt="Concept render: Noah under his parachute above the clouds at sunrise"></div><div class="shade"></div>
+  <div class="bg zoom"><img src="assets/close.jpg" alt="A BMX falling alone through golden sunrise clouds"></div><div class="shade"></div>
   <div class="inner"><div class="eyebrow r">Contact</div><h2 class="r d1">Produced by<br><span class="grad">Callie Rounds.</span></h2>
   <p class="lead r d2">Project Manager</p><a class="mail r d3" href="mailto:callierounds@gmail.com">callierounds@gmail.com</a></div>
 </section>
@@ -258,7 +274,7 @@ $$('.split').forEach(el=>el.innerHTML=el.textContent.split(' ').map(w=>'<span cl
 if(window.gsap&&!reduced){gsap.registerPlugin(ScrollTrigger);
  gsap.fromTo('#hero .wx',{y:60,opacity:0},{y:0,opacity:1,stagger:.14,duration:1.1,ease:'power3.out',delay:.1});
  gsap.timeline({scrollTrigger:{trigger:'#hero',start:'top top',end:'+=90%',scrub:1,pin:true,anticipatePin:1}})
-  .to('#hero .bg img',{scale:1.28,transformOrigin:'72% 60%',ease:'none'},0)
+  .to('#hero .bg img',{scale:1.14,transformOrigin:innerWidth<=640?'50% 25%':'50% 20%',ease:'none'},0)
   .fromTo('#hero .ch',{y:0,rotate:0,opacity:1},{immediateRender:false,y:()=>innerHeight*.9,rotate:()=>gsap.utils.random(-70,70),opacity:0,stagger:{each:.02,from:'start'},ease:'power2.in'},.05)
   .to('#hero .duet,#hero .scrollcue',{opacity:0,duration:.2},0);
  $$('.duo img').forEach(i=>gsap.fromTo(i,{scale:1.14},{scale:1,ease:'none',scrollTrigger:{trigger:i.parentNode,start:'top bottom',end:'bottom top',scrub:1}}));
