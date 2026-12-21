@@ -192,6 +192,20 @@ h2{font-size:clamp(42px,6.4vw,100px)}
 .feat .cards{grid-template-columns:repeat(4,1fr)}
 @media (max-width:900px){.feat .cards{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){#steps,.feat{padding-top:76px;padding-bottom:76px}.steps{gap:34px;margin-top:34px}.step{grid-template-columns:1fr;gap:16px}.step:nth-child(even) figure{order:0}.step figure,.duo figure{border-radius:16px}.step b{font-size:26px;margin-bottom:8px}.step p{font-size:15px}.duo{grid-template-columns:1fr;gap:10px;margin-top:28px}}
+
+#story{position:relative;z-index:1}
+.st-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:3vh;padding-top:64px;box-sizing:border-box}
+.st-head{padding:0 var(--pad)}.st-head h2{font-size:clamp(30px,3.4vw,54px);margin-top:12px}
+.st-track{display:flex;align-items:flex-end;gap:3.2vw;padding:0 var(--pad);will-change:transform}
+.st-p{flex:0 0 min(50vw,calc((100vh - 360px)*1.5))}
+.st-cap{min-height:104px;margin-bottom:16px}
+.st-cap em{display:block;font-style:normal;font-size:13px;letter-spacing:.16em;color:var(--red);margin-bottom:10px}
+.st-cap b{display:block;font-weight:300;font-size:clamp(22px,1.9vw,32px);letter-spacing:-.025em;line-height:1.12;margin-bottom:8px}
+.st-cap p{font-size:16px;line-height:1.45;color:rgba(255,255,255,.84);max-width:620px}
+.st-p figure{margin:0;aspect-ratio:3/2;border-radius:22px;overflow:hidden;background:#111}
+.st-p img{width:100%;height:100%;object-fit:cover;display:block}
+.st-bar{margin:0 var(--pad);height:2px;background:rgba(255,255,255,.18);border-radius:2px;overflow:hidden}.st-bar i{display:block;height:100%;width:100%;background:var(--red);transform-origin:0 50%;transform:scaleX(0)}
+@media (max-width:640px){.st-stage{gap:22px;padding-top:56px}.st-p{flex:0 0 84vw}.st-p figure{aspect-ratio:1/1}.st-cap{min-height:148px;margin-bottom:12px}.st-cap b{font-size:22px}.st-cap p{font-size:14.5px}.st-p figure{border-radius:16px}.st-head h2{font-size:30px}}
 #hero .who{font-size:clamp(20px,2.2vw,32px);font-weight:300;letter-spacing:-.01em;margin-top:26px}
 </style>
 </head>
@@ -211,6 +225,16 @@ h2{font-size:clamp(42px,6.4vw,100px)}
   <div class="inner"><h2 class="r">A BMX ride off the top <span class="grad">of a hot air balloon.</span></h2><p class="lead r d2">Above the clouds over Boituva, Brazil, Noah rides his BMX straight off the top of a Vavada balloon.</p></div>
 </section>
 
+
+
+
+
+<section id="story"><div class="st-stage"><div class="st-head"><div class="eyebrow">How the morning unfolds</div><h2>From a field in Brazil <span class="grad">to the top of the sky.</span></h2></div><div class="st-track"><div class="st-p"><div class="st-cap"><em>01</em><b>Sunrise in Boituva</b><p>Before dawn in the fields of Boituva, the skydiving capital of Brazil, the crew fires up the black Vavada balloon while Noah gets his BMX ready.</p></div><figure><img src="assets/inflate.jpg" alt="Concept render: Noah with his BMX in front of the Vavada balloon being inflated before sunrise" loading="lazy"></figure></div><div class="st-p"><div class="st-cap"><em>02</em><b>Above the clouds</b><p>The balloon climbs through the cloud layer into the sunrise, with Noah standing on top beside his bike, a tiny figure on a huge black dome.</p></div><figure><img src="assets/wide.jpg" alt="Concept render: the Vavada balloon above the clouds with Noah and his bike on top" loading="lazy"></figure></div><div class="st-p"><div class="st-cap"><em>03</em><b>Riding the balloon</b><p>He rides across the top of the envelope, nothing around him but sky, heading for the edge.</p></div><figure><img src="assets/top.jpg" alt="Concept render: Noah riding his BMX across the top of the balloon above the clouds" loading="lazy"></figure></div><div class="st-p"><div class="st-cap"><em>04</em><b>Over the edge</b><p>One push and he rolls off, filmed from his helmet as the sea of clouds opens up beneath his front wheel.</p></div><figure><img src="assets/pov.jpg" alt="Concept render: helmet camera view over the handlebars, the balloon falling away to the clouds" loading="lazy"></figure></div><div class="st-p"><div class="st-cap"><em>05</em><b>Flying the bike</b><p>For a few seconds he is still on the bike in mid-air, with Vavada on the balloon beneath him.</p></div><figure><img src="assets/air.jpg" alt="Concept render: Noah in mid-air on his BMX just off the top of the balloon" loading="lazy"></figure></div><div class="st-p"><div class="st-cap"><em>06</em><b>Under canopy</b><p>Noah lets go of the bike and opens his parachute. The BMX gets a small parachute of its own, so the two of them float down through the sunrise side by side.</p></div><figure><img src="assets/canopy.jpg" alt="Concept render: Noah under his parachute, his BMX floating down beside him on its own small parachute" loading="lazy"></figure></div></div><div class="st-bar"><i></i></div></div></section>
+
+
+
+
+
 <section class="slide" id="lead"><div class="inner">
   <div><div class="eyebrow r">Led by</div><h2 class="r d1">Noah <span class="grad">Lipsitz.</span></h2>
   <p class="lead r d2">Skydiver and creator who films from planes and hot air balloons, above the clouds.</p>
@@ -218,18 +242,6 @@ h2{font-size:clamp(42px,6.4vw,100px)}
   <div class="links r d4"><a href="https://www.instagram.com/noahlipsitz/" target="_blank" rel="noopener">@noahlipsitz</a></div></div>
   <div class="photos r d2"><div><img src="assets/lead-1.jpg" alt="Noah Lipsitz smiling under a blue sky" style="object-position:50% 40%"></div><div><img src="assets/lead-2.jpg" alt="Noah Lipsitz in freefall at sunset" style="object-position:50% 40%"></div><div><img src="assets/lead-3.jpg" alt="Noah Lipsitz on a balloon basket high above a city" style="object-position:50% 40%"></div></div>
 </div></section>
-
-<section class="slide half" id="concept">
-  <div class="bg zoom"><img src="assets/wide.jpg" alt="Concept render: the Vavada balloon above the clouds with Noah and his bike on top"></div><div class="shade"></div>
-  <div class="inner"><div><div class="eyebrow r">The concept</div><h2 class="r d1">One balloon, <span class="grad">one bike.</span></h2></div>
-  <div class="r d2"><p class="lead">At sunrise the balloon climbs above a sea of clouds. Noah stands on the very top with his BMX, Vavada on the envelope beneath his wheels, and the crew in the basket below filming every second.</p></div></div>
-</section>
-
-<section class="slide" id="steps"><div class="inner"><div class="eyebrow r">How it plays out</div><h2 class="r d1">From the field <span class="grad">to the edge.</span></h2><div class="steps"><div class="step r"><figure><img src="assets/inflate.jpg" alt="Concept render: Noah with his BMX in front of the Vavada balloon being inflated before sunrise" loading="lazy"></figure><div><em>01</em><b>Sunrise in Boituva</b><p>Before dawn in the fields of Boituva, the skydiving capital of Brazil, the crew fires up the black Vavada balloon while Noah gets his BMX ready.</p></div></div><div class="step r"><figure><img src="assets/top.jpg" alt="Concept render: Noah riding his BMX across the top of the balloon above the clouds" loading="lazy"></figure><div><em>02</em><b>On top of the balloon</b><p>Above the clouds, Noah climbs onto the top of the envelope, a huge black dome with nothing around it but sky, and rides across it toward the edge.</p></div></div><div class="step r"><figure><img src="assets/pov.jpg" alt="Concept render: helmet camera view over the handlebars, the balloon falling away to the clouds" loading="lazy"></figure><div><em>03</em><b>Over the edge</b><p>One push and he rolls off, filmed from his helmet as the sea of clouds opens up beneath his front wheel.</p></div></div><div class="step r"><figure><img src="assets/canopy.jpg" alt="Concept render: Noah under his parachute, his BMX floating down beside him on its own small parachute" loading="lazy"></figure><div><em>04</em><b>Under canopy</b><p>Noah lets go of the bike and opens his parachute. The BMX gets a small parachute of its own, so the two of them float down through the sunrise side by side.</p></div></div></div></div></section>
-
-
-
-
 
 <section class="slide" id="gets"><div class="inner">
   <div class="eyebrow r">The partnership</div><h2 class="r d1">What Vavada <span class="grad">gets.</span></h2>
@@ -292,6 +304,12 @@ rcl.forEach((c,n)=>{let sd=n*131+7;const rnd=()=>(sd=(sd*16807)%2147483647)/2147
 function rise(){const vh=innerHeight,a=$('#lead').offsetTop-vh*.5,b=$('#close').offsetTop-vh*.9,p=Math.max(0,Math.min(1,(scrollY-a)/(b-a)));rsky.style.setProperty('--p',p);
  rsun.style.transform='translateY('+(vh*(.78-p*.66))+'px)';rcl.forEach(c=>c.style.transform='translateY('+(+c.dataset.y-60+p*90*c.dataset.s)+'vh)')}
 addEventListener('scroll',rise,{passive:true});addEventListener('resize',rise);addEventListener('load',()=>{window.ScrollTrigger&&ScrollTrigger.refresh();rise()});rise();
+
+;(function(){const sec=$('#story');if(!sec)return;const tr=sec.querySelector('.st-track'),bar=sec.querySelector('.st-bar i'),P=[...sec.querySelectorAll('.st-p')];let x=0,max=0;
+function size(){max=Math.max(0,tr.scrollWidth-innerWidth);sec.style.height=(innerHeight+max*1.15)+'px';window.ScrollTrigger&&ScrollTrigger.refresh()}
+function tick(){const r=sec.getBoundingClientRect(),run=r.height-innerHeight,p=run>0?Math.min(1,Math.max(0,-r.top/run)):0;x+=(p*max-x)*.14;tr.style.transform='translate3d('+(-x)+'px,0,0)';bar.style.transform='scaleX('+p+')';
+ const c=innerWidth/2;P.forEach(e=>{const b=e.getBoundingClientRect(),d=Math.abs(b.left+b.width/2-c)/innerWidth;e.style.filter="brightness("+(d<.36?1:Math.max(.35,1-(d-.36)*2)).toFixed(3)+")"});requestAnimationFrame(tick)}
+addEventListener('resize',size);addEventListener('load',size);size();tick()})();
 </script>
 </body>
 </html>
