@@ -215,12 +215,13 @@ html,body{overscroll-behavior-x:none}
 /* images-only carousel (Callie 21 Dec) */#story .st-stage{gap:3vh;padding-top:72px}#story .st-p{flex:0 0 min(64vw,calc((100vh - 170px)*1.5))}@media (max-width:640px){#story .st-p{flex:0 0 88vw}#story .st-p figure{aspect-ratio:4/5}}/* hook head in frame */@media (min-width:641px){#hook .bg img{object-position:50% 0}}
 /* photos melt into the sky around the price */
 #time .bg,#time .shade{-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 24%,#000 58%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,#000 24%,#000 58%,transparent 100%)}#close{-webkit-mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.35) 12%,#000 36%);mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.35) 12%,#000 36%)}
+.bar .lock{margin-right:auto}.back{display:inline-flex;flex:none;align-items:center;justify-content:center;width:34px;height:34px;margin:0 10px 0 -8px;border-radius:50%;color:#fff;opacity:.9;transition:background .2s}.back:hover{background:rgba(255,255,255,.12)}.back svg{width:22px;height:22px}
 </style>
 </head>
 <body>
 <div id="sky"><div id="sun"></div><canvas class="cl" data-y="70" data-s="1.6" data-x="-10"></canvas><canvas class="cl" data-y="95" data-s="1.2" data-x="40"></canvas><canvas class="cl" data-y="120" data-s="1.9" data-x="10"></canvas></div>
 <div class="progress" id="progress"></div>
-<div class="bar" id="bar"><div class="lock"><img class="av" src="assets/lead-ig.jpg?v=4adf61de" alt=""><b>Noah Lipsitz</b><i>×</i><img src="assets/vavada.svg?v=4ae1bcf0" alt="Vavada"></div><span>Ride the Sky</span></div>
+<div class="bar" id="bar"><a class="back" href="https://callierounds.com/vavada/" aria-label="Back to all concepts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></a><div class="lock"><img class="av" src="assets/lead-ig.jpg?v=4adf61de" alt=""><b>Noah Lipsitz</b><i>×</i><img src="assets/vavada.svg?v=4ae1bcf0" alt="Vavada"></div><span>Ride the Sky</span></div>
 
 <section class="slide" id="hero">
   <div class="frame"><div class="bg"><picture><source media="(max-width:640px)" srcset="assets/hero-m.jpg?v=925f044c"><img src="assets/hero.jpg?v=59525e6d" alt="Concept render: Noah standing with his BMX on top of a black Vavada hot air balloon above the clouds"></picture></div><div class="shade"></div></div>
