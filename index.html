@@ -207,16 +207,19 @@ h2{font-size:clamp(42px,6.4vw,100px)}
 .st-bar{margin:0 var(--pad);height:2px;background:rgba(255,255,255,.18);border-radius:2px;overflow:hidden}.st-bar i{display:block;height:100%;width:100%;background:var(--red);transform-origin:0 50%;transform:scaleX(0)}
 @media (max-width:640px){.st-stage{gap:22px;padding-top:56px}.st-p{flex:0 0 84vw}.st-p figure{aspect-ratio:1/1}.st-cap{min-height:148px;margin-bottom:12px}.st-cap b{font-size:22px}.st-cap p{font-size:14.5px}.st-p figure{border-radius:16px}.st-head h2{font-size:30px}}
 #hero .who{font-size:clamp(20px,2.2vw,32px);font-weight:300;letter-spacing:-.01em;margin-top:26px}
+.lock{display:flex;align-items:center;gap:10px;opacity:0;transition:opacity .4s}.bar.past .lock{opacity:1}.bar .lock .av{width:26px;height:26px;border-radius:50%;object-fit:cover}.lock b{font-weight:400;font-size:14px}.lock i{font-style:normal;opacity:.8}.duet{display:flex;align-items:center;gap:24px;margin-bottom:34px}.person{display:flex;align-items:center;gap:16px;text-decoration:none;color:#fff}.ring{width:92px;height:92px;border-radius:50%;padding:3px;background:linear-gradient(45deg,#feda75,#fa7e1e 25%,#d62976 55%,#962fbf 80%,#4f5bd5);flex:none}.ring img{width:100%;height:100%;border-radius:50%;border:3px solid #14101a;object-fit:cover}.nm b{display:block;font-weight:400;font-size:clamp(22px,2.1vw,30px);letter-spacing:-.02em;line-height:1.15}.nm em{display:flex;align-items:center;gap:7px;font-style:normal;font-size:16px;color:rgba(255,255,255,.88);margin-top:4px}.ig{width:19px;height:19px;fill:none;stroke:#fff;stroke-width:1.9}.ig .dot{fill:#fff;stroke:none}.duet .x{font-size:34px;font-weight:200}.duet .vv{height:clamp(24px,2.5vw,36px);width:auto}@media (max-width:640px){.duet{gap:13px;margin-bottom:16px}.person{gap:11px}.ring{width:60px;height:60px;padding:2px}.ring img{border-width:2px}.nm b{font-size:19px}.nm em{font-size:14px;margin-top:1px}.ig{width:16px;height:16px}.duet .x{font-size:24px}.duet .vv{height:21px}}
+@media (max-width:640px){.bar.past>span{display:none}.bar .lock b{white-space:nowrap}.duet{gap:10px}.person{gap:9px}.ring{width:54px;height:54px}.nm b{white-space:nowrap}.duet .vv{height:18px}}
+#time{position:relative;overflow:hidden}#time .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}#time .shade{background:linear-gradient(0deg,rgba(5,5,7,.9) 0%,rgba(5,5,7,.6) 45%,rgba(5,5,7,.4) 100%)}#time .inner{position:relative;z-index:2}
 </style>
 </head>
 <body>
 <div id="sky"><div id="sun"></div><canvas class="cl" data-y="70" data-s="1.6" data-x="-10"></canvas><canvas class="cl" data-y="95" data-s="1.2" data-x="40"></canvas><canvas class="cl" data-y="120" data-s="1.9" data-x="10"></canvas></div>
 <div class="progress" id="progress"></div>
-<div class="bar" id="bar"><img src="assets/vavada.svg" alt="Vavada"><span>Ride the Sky</span></div>
+<div class="bar" id="bar"><div class="lock"><img class="av" src="assets/lead-ig.jpg" alt=""><b>Noah Lipsitz</b><i>×</i><img src="assets/vavada.svg" alt="Vavada"></div><span>Ride the Sky</span></div>
 
 <section class="slide" id="hero">
   <div class="frame"><div class="bg"><picture><source media="(max-width:640px)" srcset="assets/hero-m.jpg"><img src="assets/hero.jpg" alt="Concept render: Noah standing with his BMX on top of a black Vavada hot air balloon above the clouds"></picture></div><div class="shade"></div></div>
-  <div class="inner"><h1><span class="split">Ride</span><br><span class="split">the Sky.</span></h1><p class="who">Noah Lipsitz × Vavada</p></div>
+  <div class="inner"><div class="duet"><a class="person" href="https://www.instagram.com/noahlipsitz/" target="_blank" rel="noopener" aria-label="Noah Lipsitz on Instagram"><span class="ring"><img src="assets/lead-ig.jpg" alt="Noah Lipsitz"></span><span class="nm"><b>Noah Lipsitz</b><em><svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.6"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.4" cy="6.6" r="1.2" class="dot"/></svg>@noahlipsitz</em></span></a><span class="x">×</span><img class="vv" src="assets/vavada.svg" alt="Vavada"></div><h1><span class="split">Ride</span><br><span class="split">the Sky.</span></h1></div>
   <div class="scrollcue">Scroll</div>
 </section>
 
@@ -253,7 +256,7 @@ h2{font-size:clamp(42px,6.4vw,100px)}
   </div>
 </div></section>
 
-<section class="slide" id="time"><div class="inner">
+<section class="slide" id="time"><div class="bg"><img src="assets/time.jpg" alt="Concept render: the Vavada balloon above the clouds at sunrise with Noah on top"></div><div class="shade"></div><div class="inner">
   <div class="eyebrow r">Timeline</div><h2 class="r d1">From green light <span class="grad">to takeoff.</span></h2>
   <div class="track r d2"><div class="fill"></div><div class="stop"><i></i><em>Early January 2027</em><b>Green light</b><span>Approval locks the balloon and the crew.</span></div><div class="stop"><i></i><em>February 2027</em><b>Takeoff</b><span>At sunrise over Boituva, Brazil.</span></div></div>
 </div></section>
@@ -316,5 +319,6 @@ const stg=sec.querySelector('.st-stage');stg.style.touchAction='pan-y pinch-zoom
  stg.addEventListener('touchmove',e=>{const t=e.touches[0],dx=tx-t.clientX,dy=ty-t.clientY;if(!lk&&(Math.abs(dx)>6||Math.abs(dy)>6))lk=Math.abs(dx)>Math.abs(dy)?'x':'y';if(lk==='x'){e.preventDefault();scrollBy(0,dx*ratio());tx=t.clientX;ty=t.clientY}},{passive:false});
 addEventListener('resize',size);addEventListener('load',size);size();tick()})();
 </script>
+<script>addEventListener('scroll',()=>{const y=scrollY,v=innerHeight;document.getElementById('bar').classList.toggle('past',y>v*.6)},{passive:true})</script>
 </body>
 </html>
