@@ -213,6 +213,8 @@ h2{font-size:clamp(42px,6.4vw,100px)}
 html,body{overscroll-behavior-x:none}
 /* head never cropped on wide screens */@media (min-width:641px){#hero .bg img{object-position:100% 0}}
 /* images-only carousel (Callie 21 Dec) */#story .st-stage{gap:3vh;padding-top:72px}#story .st-p{flex:0 0 min(64vw,calc((100vh - 170px)*1.5))}@media (max-width:640px){#story .st-p{flex:0 0 88vw}#story .st-p figure{aspect-ratio:4/5}}/* hook head in frame */@media (min-width:641px){#hook .bg img{object-position:50% 0}}
+/* photos melt into the sky around the price */
+#time .bg,#time .shade{-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 24%,#000 58%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,#000 24%,#000 58%,transparent 100%)}#close{-webkit-mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.35) 12%,#000 36%);mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.35) 12%,#000 36%)}
 </style>
 </head>
 <body>
@@ -323,5 +325,6 @@ const stg=sec.querySelector('.st-stage');stg.style.touchAction='pan-y pinch-zoom
 addEventListener('resize',size);addEventListener('load',size);size();tick()})();
 </script>
 <script>addEventListener('scroll',()=>{const y=scrollY,v=innerHeight;document.getElementById('bar').classList.toggle('past',y>v*.6)},{passive:true})</script>
+<script>/* background sun fades out before the timeline photo */(function(){const u=document.getElementById('sun'),t=document.getElementById('time');function f(){const r=t.getBoundingClientRect().top/innerHeight;u.style.setProperty('opacity',Math.max(0,Math.min(1,(r-.95)/.5)),'important')}addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f()})()</script>
 </body>
 </html>
